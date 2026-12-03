@@ -133,6 +133,12 @@ h1{font-size:22px;font-weight:500;margin:0;letter-spacing:-.015em;line-height:1.
 .links svg{position:relative;width:18px;height:18px;fill:currentColor;transform:translate(var(--ix,0),var(--iy,0));transition:transform .5s var(--ease)}
 .links .tip{position:absolute;top:calc(100% + 10px);left:50%;font-size:12px;letter-spacing:.02em;color:var(--mute);white-space:nowrap;pointer-events:none;opacity:0;transform:translate(-50%,-4px);transition:opacity .35s var(--ease),transform .5s var(--ease)}
 .links a:hover .tip,.links a:focus-visible .tip{opacity:1;transform:translate(-50%,0)}
+/* Bare ikonene, uten sirkel: klikkflaten er fortsatt 44px, og ikonet står i flukt med teksten */
+.links{gap:4px;margin-left:-11px}
+.links a,.links a:hover,.links a:focus-visible{border-color:transparent;background:none}
+.links .fill{display:none}
+.links a:hover,.links a:focus-visible{color:var(--ink)}
+.links svg{width:22px;height:22px}
 
 /* Globus: steder jeg har bodd. Roterer rolig mellom landene, kan dras, og landknappene styrer den */
 .label{font-size:13px;font-weight:500;color:var(--mute);margin:0 0 8px;line-height:1.6}
